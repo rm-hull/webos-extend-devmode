@@ -1,0 +1,10 @@
+services:
+  webos-extend-devmode:
+    image: ghcr.io/rm-hull/webos-extend-devmode:latest
+    container_name: webos-extend-devmode
+    restart: unless-stopped
+    environment:
+      LG_SESSION_TOKENS: ${LG_SESSION_TOKENS}
+      CHECK_INTERVAL_SECONDS: 86400
+      MIN_OK_HOURS: 990
+      TZ: Europe/London
